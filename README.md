@@ -2,7 +2,7 @@
 
 # Enflish
 
-This application was created as a project for a competition. I developed it for my girlfriend. The goal of the competition was to find ways to improve school grounds and make them more engaging—something along those lines. My girlfriend designed a map/plan for the revamped space, but the competition requirements called for an accompanying application or a Telegram bot. An app seemed simpler and more user-friendly, so we chose that route.
+This application was created as a project for a competition. I developed it for my girlfriend in 2024 year. The goal of the competition was to find ways to improve school grounds and make them more engaging—something along those lines. My girlfriend designed a map/plan for the revamped space, but the competition requirements called for an accompanying application or a Telegram bot. An app seemed simpler and more user-friendly, so we chose that route.
 
 There are 6 versions of the application in total. 
 
@@ -22,7 +22,7 @@ That said, the app isn’t fully polished—for one thing, there’s no direct i
 
 # Русский
 
-Данное приложение было создано как проект для одного из конкурсов. Я делал его для своей девушки. Суть конкурса заключалась в том, как улучшить территорию школы и сделать её интереснее (что-то вроде того). Моя девушка разработала план-карту с изменённой территорией, но по условиям конкурса требовалось какое-то приложение или Telegram-бот. Приложение оказалось проще и удобнее, поэтому выбор пал именно на него.
+Данное приложение было создано как проект для одного из конкурсов. Я делал его для своей девушки в 2024 году. Суть конкурса заключалась в том, как улучшить территорию школы и сделать её интереснее (что-то вроде того). Моя девушка разработала план-карту с изменённой территорией, но по условиям конкурса требовалось какое-то приложение или Telegram-бот. Приложение оказалось проще и удобнее, поэтому выбор пал именно на него.
 
 Всего существует 6 версий приложения. 
 
